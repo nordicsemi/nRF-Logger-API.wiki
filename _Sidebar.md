@@ -1,0 +1,1 @@
+# To get https://github.com/NordicSemiconductor/nRF-Logger-API.wiki.git
